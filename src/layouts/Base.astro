@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import AgenteWidget from '../components/AgenteWidget.astro';
 import { SITE } from '../lib/site';
+import Analytics from '@vercel/analytics/astro';
 
 interface Props {
   title: string;
@@ -79,6 +80,8 @@ const plausible = import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN;
     </script>
 
     {jsonLd.map((bloque) => <script type="application/ld+json" set:html={bloque} />)}
+
+    <Analytics />
 
     {
       plausible && (
