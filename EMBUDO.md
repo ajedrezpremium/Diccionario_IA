@@ -12,7 +12,7 @@ Estrategia de 3 niveles. Cada nivel tiene un propósito distinto y no compiten e
 ## Nivel 2 — Libro anual (100 términos, pago, Amazon)
 
 - **Qué:** edición anual de 100 términos, diseño y metodología profesional, con índice, FAQ, errores frecuentes y checklist.
-- **Formato:** tapa blanda **14,99 €** · ebook **6,99 €** en Amazon (editorial JRedition, autor Roberto Páramos Domínguez).
+- **Formato:** tapa blanda **19,49 €** · ebook **9,99 €** en Amazon (editorial JRedition, autor Roberto Páramos Domínguez).
 - **Para qué:** monetizar a quien quiere el contenido completo en un soporte editado y duradero.
 - **Acceso:** de pago. No se regala ni se incluye en la guía gratuita.
 

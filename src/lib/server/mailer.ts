@@ -10,6 +10,7 @@ function plantillaLibro(): string {
     <a href="${enlace}" style="background:#3f3aa8;color:#fff;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;display:inline-block">Descargar la guía</a>
   </p>
   <p style="font-size:14px;color:#5d616b">Si el botón no funciona, copia este enlace:<br><a href="${enlace}" style="color:#3f3aa8">${enlace}</a></p>
+  <p style="font-size:14px;color:#5d616b">¿Quieres los 120 términos? En Amazon: <a href="${SITE.amazonPapel}" style="color:#3f3aa8">tapa blanda 19,49 €</a> · <a href="${SITE.amazonEbook}" style="color:#3f3aa8">ebook 9,99 €</a>.</p>
   <hr style="border:none;border-top:1px solid #e2ddd2;margin:24px 0">
   <p style="font-size:14px;color:#5d616b">¿Quieres aplicar esto a tu negocio? Responde a este correo y lo vemos. Sin compromiso.</p>
   <p style="font-size:13px;color:#5d616b">Chess AI Agency<br>${SITE.agencyUrl}</p>
@@ -35,7 +36,7 @@ export async function enviarLibroPorEmail(email: string): Promise<{ ok: boolean;
       from: `"${process.env.GMAIL_FROM_NAME || SITE.name}" <${usuario}>`,
       to: email,
       subject: 'Tu Guía rápida de IA para tu negocio (20 términos)',
-      text: `Gracias por pedir la Guía rápida de IA para tu negocio (20 términos). Descárgala aquí: ${urlAbsoluta(SITE.pdf)}\n\n¿Quieres los 120 términos? Búscalo en Amazon: ${SITE.amazon}\n\nChess AI Agency · ${SITE.agencyUrl}`,
+      text: `Gracias por pedir la Guía rápida de IA para tu negocio (20 términos). Descárgala aquí: ${urlAbsoluta(SITE.pdf)}\n\n¿Quieres los 120 términos? En Amazon:\n- Tapa blanda (19,49 €): ${SITE.amazonPapel}\n- Ebook (9,99 €): ${SITE.amazonEbook}\n\nChess AI Agency · ${SITE.agencyUrl}`,
       html: plantillaLibro(),
     });
 

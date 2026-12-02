@@ -251,7 +251,7 @@ doc.moveDown(1);
 doc.font('Helvetica-Bold').fontSize(13).fillColor(TINTA).text('¿Quieres los 120 términos completos?');
 doc.moveDown(0.3);
 doc.font('Times-Roman').fontSize(10.5).fillColor(GRIS).text(
-  'El Diccionario de IA para tu negocio está disponible en Amazon: tapa blanda (14,99 €) y ebook (6,99 €). Incluye 120 términos, ejemplos, errores frecuentes, FAQ, índice y checklist ampliado.',
+  'El Diccionario de IA para tu negocio está disponible en Amazon: tapa blanda (19,49 €) y ebook (9,99 €). Incluye 120 términos, ejemplos, errores frecuentes, FAQ, índice y checklist ampliado.',
   { lineGap: 4 },
 );
 doc.moveDown(0.5);
@@ -290,7 +290,7 @@ doc.fillColor('#ffffff').font('Helvetica-Bold').fontSize(14).text('ENTIENDE LA I
 doc.font('Helvetica').fontSize(12).fillColor('#dcd8ff').text('20 términos · guía gratuita · checklist inicial', 56, 240);
 doc.font('Times-Roman').fontSize(11).fillColor('#ffffff').text('La IA no es magia ni amenaza: es una herramienta. Esta guía te da el vocabulario para empezar a decidir con criterio.', 56, 300, { width: 483, lineGap: 4 });
 doc.font('Helvetica-Bold').fontSize(11).fillColor(GOLD).text('¿Quieres los 120 términos completos?', 56, 380);
-doc.font('Helvetica').fontSize(10).fillColor('#b9b5e8').text('Búscalo en Amazon: tapa blanda 14,99 € · ebook 6,99 €', 56, 405);
+doc.font('Helvetica').fontSize(10).fillColor('#b9b5e8').text('Búscalo en Amazon: tapa blanda 19,49 € · ebook 9,99 €', 56, 405);
 doc.font('Helvetica').fontSize(9).fillColor('#8f8ad8').text('agency.ajedrezpremium.com · chessagencyai@gmail.com', 56, doc.page.height - 80);
 
 doc.end();

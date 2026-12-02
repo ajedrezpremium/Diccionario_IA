@@ -262,7 +262,7 @@ for (const [i, p] of preguntas.entries()) {
 doc.moveDown(1);
 doc.font('Helvetica-Bold').fontSize(13).fillColor(TINTA).text('¿Quieres los 120 términos completos?');
 doc.moveDown(0.3);
-doc.font('Times-Roman').fontSize(10.5).fillColor(GRIS).text('El Diccionario de IA para tu negocio está disponible en Amazon: tapa blanda (14,99 €) y ebook (6,99 €).', { lineGap: 4 });
+doc.font('Times-Roman').fontSize(10.5).fillColor(GRIS).text('El Diccionario de IA para tu negocio está disponible en Amazon: tapa blanda (19,49 €) y ebook (9,99 €).', { lineGap: 4 });
 doc.moveDown(0.4);
 doc.font('Helvetica-Bold').fontSize(10).fillColor(AZUL).text('Busca «Diccionario de IA para tu negocio» en Amazon');
 

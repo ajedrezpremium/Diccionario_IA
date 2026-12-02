@@ -43,7 +43,7 @@ Pero, con los datos visibles hoy, mi opinión honesta es que **como estrategia p
 
 - `README.md`, `MONETIZACION.md`, `EMBUDO.md`, `PLAN_v2.0.md`, `package.json`, `src/data/empresa.ts`, `src/pages/aviso-legal.astro`, `.env.example`.
 - Stack: Astro 6 estático + `@astrojs/vercel`; APIs `/api/agente`, `/api/lead`, `/api/leads`, `/api/sugerencias`, `/api/diagnostico`; **Supabase por REST** (`leads`, `sugerencias`, `rate_limits`, **RLS sin acceso público**); **Gmail SMTP**; **Groq/OpenRouter**; **Plausible opcional**; **no hay Stripe/PayPal ni pagos**; **no hay cuentas**; **licencia propietaria** ("no reproducción íntegra ni venta"); **`EMPRESA.nif = 'B-XXXXXXXX'`, domicilio placeholder** ("completa los datos fiscales antes de publicar"); nada de mecenazgo/donación/crowdfunding (solo **patrocinio** comercial ya previsto); `MONETIZACION.md` **"No vendas datos de leads. Nunca."**; PLAN Fase 6 **KDP**; `/api/sugerencias`; `PDF gratis contra email`.
-- Libro en `EMBUDO.md` Nivel 2: **Amazon, tapa blanda 14,99 € / ebook 6,99 €, JRedition, autor Roberto Páramos Domínguez**; web no canibaliza libro; guía gratis no canibaliza. 
+- Libro en `EMBUDO.md` Nivel 2: **Amazon, tapa blanda 19,49 € / ebook 9,99 €, JRedition, autor Roberto Páramos Domínguez**; web no canibaliza libro; guía gratis no canibaliza. 
 - Agente limitado: `AI_MAX_TOKENS=700`, `RATE_LIMIT_PER_MIN=12`, `RATE_LIMIT_PER_DAY=120`, modelo por defecto `openai/gpt-oss-120b`, `AI_PROVIDER=groq`, modelos "free" en OpenRouter. 
 - Aviso legal: acceso gratuito sin registro; legislación española; mención "Su mención no implica patrocinio"; propiedad intelectual. 
 - Actividad: "desarrollo e integración de agentes de inteligencia artificial"; `Chess AI Agency`; `PUBLIC_SITE_URL=https://diccionario.ajedrezpremium.com`. 
@@ -234,7 +234,7 @@ Seguir `MONETIZACION.md`/`PLAN_v2.0.md` (embudo → medir → Stripe producto/me
 ## Referencias (repo y enlaces verificados)
 
 - `MONETIZACION.md` (embudo; Modelos A–E; patrocinio ≥3.000; no vender datos; cumplimiento; 90 días). 
-- `EMBUDO.md` (3 niveles; PDF gratis; libro Amazon pago 14,99/6,99; KDP/JRedition). 
+- `EMBUDO.md` (3 niveles; PDF gratis; libro Amazon pago 19,49/9,99; KDP/JRedition). 
 - `PLAN_v2.0.md` (Fase 0 analítica; Fase 3 Stripe + patrocinio; Fase 6 KDP + i18n + comunidad). 
 - `README.md`, `src/data/empresa.ts`, `src/pages/aviso-legal.astro`, `.env.example`, `package.json`. 
 - Lichess: `https://lichess.org/patron`, `https://lichess.org/features`, `https://lichess.org/costs`. 
